@@ -142,6 +142,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Looking Glass](https://github.com/dmolchanenko/LookingGlass) - Java application that offers a cross-browser element inspector and Selenium code generator.
 - [Silk WebDriver](https://www.microfocus.com/products/silk-portfolio/silk-webdriver/) - A Selenium IDE alternative for record, playback, and script export, from the creators of SilkTest.
 - [Fire IE Selenium](https://code.google.com/archive/p/fire-ie-selenium/) - Microsoft Excel-based tool providing element inspection for Internet Explorer browser.
+- [Browz](https://gobrowz.com/integrations/automation/selenium?ref=gh-awesome-selenium) - Desktop browser that gives each script or agent a separate, persistent profile with its own proxy and logins; Selenium attaches to a running profile through ChromeDriver's `debuggerAddress`. Free plan.
 
 ### Selenium Grid
 
