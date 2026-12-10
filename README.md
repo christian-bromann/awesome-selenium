@@ -90,6 +90,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 - [Wopee.io](https://wopee.io) - Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.
 
+- [Delta-QA Vision](https://github.com/delta-qa-com/delta-qa-vision) - Visual regression SDKs for Selenium tests in Java, Python, .NET, Ruby, PHP and JavaScript: the Delta-QA service compares each checked page with the test's baseline. Apache-2.0; requires a Delta-QA account (free plan available).
+
 ### Containers
 
 #### Docker
